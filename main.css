@@ -140,3 +140,87 @@ button{
 button:hover{
     background-color: #2d8cf0;
 }
+
+/* Cyber Questions */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color: rgba(0, 179, 255, 0.578);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:130vh;
+}
+
+
+#container{
+    width:90%;
+    width:600px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    color:rgba(0, 128, 255, 0.963);
+    text-align:center;
+    margin-bottom:15px;
+}
+
+#container p{
+    text-align:center;
+    color:#555;
+    margin-bottom:25px;
+    line-height:1.5;
+}
+
+.questionbox{
+    margin-bottom:20px;
+}
+
+.questionbox label{
+    display:block;
+    margin-bottom:8px;
+    color:#0056d6;
+    font-weight:bold;
+}
+
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:10px;
+    border:2px solid #d6e4ff;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+}
+
+
+input:focus{
+    border-color:rgba(0, 0, 0, 0.612);
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:rgba(0, 60, 255, 0.808);
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:rgba(0, 70, 234, 0.92);
+}
